@@ -6,4 +6,4 @@ To use the [X-Wing Unified 2.0 Mod:link:](https://steamcommunity.com/sharedfiles
 4. Get used to TTS, play tutorial familiarize how to interact with objects. You need to know the rules and how to play X-Wing TMG. Most of the activity you do in a real game have also to be done in TTS. There is no notification to tell you what to do at the right moment.
 5. Create a table (single player) and load X-Wing Unified 2.0 under Workshop. 
 
-How to import you Squad into TTS, basic controls and useful hotkeys are explained [here](https://github.com/zatho-ger/TTS_X-Wing2.0/wiki/Quickplay-Guide). There are also excellent video Tutorials on [basics:link:](https://youtu.be/sxZGjreyUGc) and [advanced:link:](https://youtu.be/kLgS8XM2-zQ) features. Some details have been changed in current mod though.
+How to import you Squad into TTS, basic controls and useful hotkeys are explained [here](https://github.com/zatho-ger/TTS_X-Wing2.0/wiki/Quickplay-Guide). There are also excellent video Tutorials on Youtube: [basics:link:](https://youtu.be/sxZGjreyUGc) and [advanced:link:](https://youtu.be/kLgS8XM2-zQ) features. Some details have been changed in current mod though.
