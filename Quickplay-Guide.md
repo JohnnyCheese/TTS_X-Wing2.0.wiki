@@ -31,7 +31,7 @@ You can either spawn a list directly or save it into a data disk. Data disk can 
 ## 4. Checking Range, Arc and Closest Distance 
 * *A* on the left of a dial opens a menu to spawn ring that show what is in range 1, 2 or 3 around a ship as well as front [(pic)](https://raw.githubusercontent.com/zatho-ger/TTS_X-Wing2.0/master/Wikimedia/Range.jpg), side and rear arcs. 
 * The easiest way to determine your targets is the arc checker. It gives you shortest distance to all ships in arc and range, that belong to players with other colors. Just right-click on a ship and select an arc you can shoot at [(pic)](https://raw.githubusercontent.com/zatho-ger/TTS_X-Wing2.0/master/Wikimedia/Arc-checker.jpg). 
-* In chat all targets ant their range are listed. As you can see in the [picture](https://raw.githubusercontent.com/zatho-ger/TTS_X-Wing2.0/master/Wikimedia/Arc-checker.jpg), different colors are used for objects in or out of the bullseye (blue and puple for unobstruced and yellow and red for obstructed, respectively) 
+* In chat all targets ant their range are listed. As you can see in the [picture](https://raw.githubusercontent.com/zatho-ger/TTS_X-Wing2.0/master/Wikimedia/Arc-checker.jpg), different colors are used for objects in or out of the bullseye (blue and puple for unobstruced and yellow and red for obstructed, respectively).
 * If you play in solo mode, you need to change your player color by clicking on your name on the top right corner of the screen. Assign one dial as red player and one as blue. Then the arc checker will treat these ships as valid targets to each other.
 
 ## 5. Rolling Dice, Modify Dice and Deal Damage
