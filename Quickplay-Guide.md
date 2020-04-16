@@ -28,4 +28,14 @@ You can either spawn a list directly or save it into a data disk. Data disk can 
 * Actions that assign a token can be chosen in T-menu or taken from the stocks at the middle of the table. The tokens are moved with the ship next to it. 
 * Drop a new target lock token on your ship and it will receive the name of the ship. This helps to keep track to whom the token belongs.
 
-## 4. Checking Attack Range and Closest Distance
+## 4. Checking Range, Arc and Closest Distance 
+* *A* on the left of a dial opens a menu to spawn ring that show what is in range 1, 2 or 3 around a ship as well as front [(pic)](https://raw.githubusercontent.com/zatho-ger/TTS_X-Wing2.0/master/Wikimedia/Range.jpg), side and rear arcs. 
+* The easiest way to determine your targets is the arc checker. It gives you shortest distance to all ships in arc and range, that belong to players with other colors. Just right-click on a ship and select an arc you can shoot at [(pic)](https://raw.githubusercontent.com/zatho-ger/TTS_X-Wing2.0/master/Wikimedia/Arc-checker.jpg). 
+* If you play in solo mode, you need to change your player color by clicking on your name on the top right corner of the screen. Assign one dial as red player and one as blue. Then the arc checker will treat these ships as valid targets to each other.
+
+## 5. Rolling Dice, Modify Dice and Deal Damage
+* Draw dice out of the stock in the middle of the table. If you hold one dice and right-click on the stock you can draw more dice out of it. Drop them at a free spot and select all of them by drawing a box.
+* Press **R** (as often as you like) on your keyboard whith your dice selected (edges glow yellow) to roll them. Click anywhere to unselect them and modify single die by hovering it (edges glow white) and press a number on your keybord. Each number from 1 to 8 corresponds to a side of the die.
+* Always shuffle your damag deck before you draw the first card. To shuffle, rest the mouse on it and press **R** on y our keyboard.
+
+Now you should know the basics how to play and control your ships. Look [[here|Advanced features]] how to create and join a multiplayer game und use advanced features such as Decloaking, Dropping Bombs, Starviper Barrel Rolls, Launching a Shuttle as well as useful shortcuts.
