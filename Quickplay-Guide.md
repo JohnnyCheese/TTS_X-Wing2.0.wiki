@@ -10,4 +10,4 @@ If you went through the [[prerequisite|Getting Started]], follow the next steps 
 * Single Spawner allows you to search for a specific Pilot or Upgrade.
 * Builder allows you to create your list if you don't want to use any external tool.
 
-You can either spawn a list directly or save it into a data disk. Data disk can be saved as objects in TTS and loaded in any game to spawn your list. See [Advanced features](http://) for more detail.
+You can either spawn a list directly or save it into a data disk. Data disk can be saved as objects in TTS and loaded in any game to spawn your list. See [[Advanced features|Advanced features]] for more detail.
