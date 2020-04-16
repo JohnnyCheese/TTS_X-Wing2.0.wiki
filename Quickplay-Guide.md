@@ -1,6 +1,8 @@
-This Guide will lead you step by step from how to load the mod, import your squad, connect with other players and control the basic mechanics of playing X-Wing on TTS.
+This Guide will lead you step by step from how to load the mod, import your squad, connect with other players and control the basic mechanics of playing X-Wing on TTS. 
 
-## I. Importing a squad
+If you went through the [[prerequisite|Getting Started]], follow the next steps and you are ready to play.
+
+## I. Importing a Squad
 1. First you need to create a squad. This can be done ingame or with  [FFG Squadbuilder :link:](https://squadbuilder.fantasyflightgames.com/) (not recommended), [YASB 2.0 :link:](https://raithos.github.io/) or [Launch Bay Next:link:](https://launch-bay-next.herokuapp.com/). 
 2. Go to the Spawner Terminal beside the playmat. Select depending where you built your list:
 * FFG import when you've used [FFG Squadbuilder :link:](https://squadbuilder.fantasyflightgames.com/) and paste the URL of your List that you can find [here](https://github.com/zatho-ger/TTS_X-Wing2.0/raw/master/Wikimedia/FFG_APP.jpg). Just copy the URL from your internet browser, move your curser to the white box of the Spawner, left click it when the curser shows a black **T** and press the buttons **CTRL** + **V** on your keyboard.
