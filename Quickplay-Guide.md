@@ -38,5 +38,6 @@ You can either spawn a list directly or save it into a data disk. Data disk can 
 * Draw dice out of the stock in the middle of the table. If you hold one dice and right-click on the stock you can draw more dice out of it. Drop them at a free spot and select all of them by drawing a box.
 * Press **R** (as often as you like) on your keyboard whith your dice selected (edges glow yellow) to roll them. Click anywhere to unselect them and modify single die by hovering it (edges glow white) and press a number on your keybord. Each number from 1 to 8 corresponds to a side of the die.
 * Always shuffle your damag deck before you draw the first card. To shuffle, rest the mouse on it and press **R** on y our keyboard.
+* To expose a card into take a critical damage, flip it with **F**-key or via right-click menu.
 
 Now you should know the basics how to play and control your ships. Look [[here|Advanced features]] how to create and join a multiplayer game und use advanced features such as Decloaking, Dropping Bombs, Starviper Barrel Rolls, Launching a Shuttle as well as useful shortcuts.
