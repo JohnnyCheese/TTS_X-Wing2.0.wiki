@@ -11,3 +11,11 @@ If you went through the [[prerequisite|Getting Started]], follow the next steps 
 * Builder allows you to create your list if you don't want to use any external tool.
 
 You can either spawn a list directly or save it into a data disk. Data disk can be saved as objects in TTS and loaded in any game to spawn your list. See [[Advanced features|Advanced features]] for more detail.
+
+## 2. Prepare for battle
+* First you choose your side of the table. To do so click on your name on the top right corner of the screen and choose the color you want to play (usually the red or blue) by clicking on the matching dot on the table. Move your Fleet to your colored area next to the playmat. 
+* Assign a dial to each ship. Just drop them on the models and the ship's name will appear on it. You can only control the dials assigned to your player color.
+* Choose your obstacles. To the side of the playmat you will find an infinite stock of each kind. Just klick on it an draw what you need. If you don't like its shape, move your mouse on it (the edges will glow) and press a number on your keyboard. You can also toggle between different states with right klick on an object and selecting *State*.
+* Press "Toggle Rulers" button next to the obstacles to see where you are allowed to place obstacles. Press the button again to see the startup zone for your ships. After placing ships press the button a third time and setup is complete.
+* Click the clock to start the timer. Click again to pause it.
+
