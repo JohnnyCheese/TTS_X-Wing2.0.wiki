@@ -22,7 +22,10 @@ You can either spawn a list directly or save it into a data disk. Data disk can 
 ## 3. Selecting Maneuver and Performing Actions
 * Chose *Moves* on a dial [(pic)](https://raw.githubusercontent.com/zatho-ger/TTS_X-Wing2.0/master/Wikimedia/dial.jpg) and a maneuver chart will open. Select what the ship shall perform and click *Set*. To check your setting you can peek the dial by hovering it with the mouse (the edges glow white) and pressing **ALT** + **Shift** keys. You can only peek at your own dials. The corresponding maneuver will be shown in chat.
 * Perform selected maneuver by flipping the dial and pressing *Move*. With *Temp* you can place and remove the corresponding template to check if it overlapped anything.
+* If you perform a Tallon Roll, click on *Move* and select where the ship shall be aligned.
+* Don't forget to assign a stress Token to your ship after flying red. Hover *T* on the dial and klick on the token. Or draw one from the middle of the table.
 * Boost or barrel roll with the R-menu on the dial [(pic)](https://raw.githubusercontent.com/zatho-ger/TTS_X-Wing2.0/master/Wikimedia/Action.jpg) by selecting the corresponding icon. To try different barrel rolls (top, middle or back alignment), use undo and select another icon.
 * Actions that assign a token can be chosen in T-menu or taken from the stocks at the middle of the table. The tokens are moved with the ship next to it. 
 * Drop a new target lock token on your ship and it will receive the name of the ship. This helps to keep track to whom the token belongs.
 
+## 4. Checking Attack Range and Closest Distance
