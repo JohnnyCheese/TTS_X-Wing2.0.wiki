@@ -29,36 +29,30 @@ examples:\
 2 turn right = tr2
 
 command | maneuver
----|---
+--- | ---
 s# | straight #
 k# | koiogran turn #
----|---
 br# | bank right #
 tr# | turn right #
 bl# | bank left #
 tl# | turn left #
----|---
 be#s | Segnor's loop left #
 br#s | Segnor's loop right #
----|---
 te#ft | Talon roll left # adjusting forward
 te#t | Talon roll left #
 te#bt | Talon roll left # adjusting backward
 tr#ft | Talon roll right # adjusting forward
 tr#t | Talon roll right # adjusting forward
 tr#bt | Talon roll right # adjusting backward
----|---
 be#r | Reverse bank left #
 br#r | Reverse bank right #
 s#r | Reverse #
----|---
 rl2 | Barrel Roll left
 rr2 | Barrel Roll right
 rl1 | Barrel Roll left forward
 rr1 | Barrel Roll right forward
 rl3 | Barrel Roll left back
 rr3 | Barrel Roll right back
----|---
 cs | decloak straight
 cl1 | decloak left forward
 cl2 | decloak left
