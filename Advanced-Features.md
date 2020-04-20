@@ -9,3 +9,76 @@ Some ships or upgrades spawn with a tool. To use it, assign it to a ship and use
 * Starviper's barrel rolls are special, using a 1-bank template. They are controled with the tool that spawns with the ship.
 * Some large ships can carry shuttle or Z-95 Headhunter. To undock, assign the launcher tool mother ship, place it next to the ship that you want to undoc, click "sync shuttle" and select "launch shuttle" and then drop or launch shuttle. Click Set Shuttle to shut the tool. The ship will be placed into the mother ship ([pic](https://raw.githubusercontent.com/zatho-ger/TTS_X-Wing2.0/master/Wikimedia/shuttle.jpg)). Choose a maneuver on the Shuttle's dial and perform it. 
 
+### Using the description line
+Any maneuver, boost or barrel roll can be executed without need of the dial. This might be faster if you want e.g. to coordinate a boost or change the direction/bearing of your set maneuver. Or if you want to use IG-88D's ability to perform a segnor's loop with a turn template.
+
+Any models that are loaded into the map will have the script running.
+
+To use "commands" there are 3 simple steps:
+1. Right click the model you intend to move
+2. Under ship name, there will be an empty text box (dim "Description" label visible), enter your command there
+3. Click anywhere on the map (closing the context menu)
+
+Boom! Your ship will automatically move.
+
+If your ship model is not standard (didn't came from the Collection  or Squad Builder), to make it move like a large base ship you have to add 'LGS' anywhere in its name.
+
+Move List (# = speed of the move: 1-5)\
+examples:\
+3 bank left = bl3 (or be3)\
+2 turn right = tr2
+
+command | maneuver
+---|---
+s# | straight #
+k# | koiogran turn #
+---|---
+br# | bank right #
+tr# | turn right #
+bl# | bank left #
+tl# | turn left #
+---|---
+be#s | Segnor's loop left #
+br#s | Segnor's loop right #
+---|---
+te#ft | Talon roll left # adjusting forward
+te#t | Talon roll left #
+te#bt | Talon roll left # adjusting backward
+tr#ft | Talon roll right # adjusting forward
+tr#t | Talon roll right # adjusting forward
+tr#bt | Talon roll right # adjusting backward
+---|---
+be#r | Reverse bank left #
+br#r | Reverse bank right #
+s#r | Reverse #
+---|---
+rl2 | Barrel Roll left
+rr2 | Barrel Roll right
+rl1 | Barrel Roll left forward
+rr1 | Barrel Roll right forward
+rl3 | Barrel Roll left back
+rr3 | Barrel Roll right back
+---|---
+cs | decloak straight
+cl1 | decloak left forward
+cl2 | decloak left
+cl3 | decloak left back
+cr1 | decloak right forward
+cr2 | decloak right
+cr3 | decloak right back
+
+Echo decloaking available with the decloack token (drop the token on the ship and the appropriate buttons will appear)
+
+r = range/arc ruler\
+r (on a bomb token) = range 1 template
+
+q = Undo the ship position to last saved one. Positions are automatically saved before/after a move and can be saved manually (refer to 'keep')
+
+z = Redo ship position if you undid ('q/undo') accidentally
+
+keep = Save a ship's location.  After using the keep command you can pick up and move the ship around then use 'q' to return the ship to the saved location.
+
+For more advanced commands, check:
+[https://github.com/tjakubo2/TTS_xwing/wiki/Doc%3A-Commands](https://github.com/tjakubo2/TTS_xwing/wiki/Doc%3A-Commands)
+
+Note: Ships automatically lock after auto movement.  You can right click on the ship to manually enter moves (ie barrel roll after movement).  You can also unlock the ship to move it for any reason.
