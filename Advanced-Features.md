@@ -52,7 +52,7 @@ tl4 | stationary, turn 90° counter-clockwise
 bl1r | Reverse left bank with speed 1
 s2r | Reverse straight with speed 2
 
-
+#### Repositioning
 rl2 | Barrel Roll left
 rr2 | Barrel Roll right
 rl1 | Barrel Roll left forward
