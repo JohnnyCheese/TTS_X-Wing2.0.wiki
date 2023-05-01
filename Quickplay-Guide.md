@@ -3,7 +3,7 @@ This Guide will lead you step by step from how to load the mod, import your squa
 If you went through the [[prerequisite|Getting Started]], follow the next steps and you are ready to play.
 
 ## I. Importing a Squad
-1. First you need to create a squad. This can be done ingame or with  [FFG Squadbuilder:link:](https://squadbuilder.fantasyflightgames.com/) (not recommended), [YASB 2.0 :link:](https://raithos.github.io/) or [Launch Bay Next:link:](https://launch-bay-next.herokuapp.com/). 
+1. First you need to create a squad. This can be done ingame or with [YASB 2.0 :link:](https://raithos.github.io/) or [Launch Bay Next:link:](https://launch-bay-next.herokuapp.com/). 
 2. Go to the Spawner Terminal [(pic)](https://raw.githubusercontent.com/zatho-ger/TTS_X-Wing2.0/master/Wikimedia/Spawner.jpg)  beside the playmat. Select depending where you built your list:
 * FFG import when you've used [FFG Squadbuilder :link:](https://squadbuilder.fantasyflightgames.com/) and paste the URL of your List that you can find [here](https://github.com/zatho-ger/TTS_X-Wing2.0/raw/master/Wikimedia/FFG_APP.jpg). Just copy the URL from your internet browser, move your curser to the white box of the Spawner, left click it when the curser shows a black **T** and press the buttons **CTRL** + **V** on your keyboard.
 * [YASB 2.0 :link:](https://raithos.github.io/) (Print./View as Text > TTS) and [Launch Bay Next :link:](https://launch-bay-next.herokuapp.com/) (Actions > Copy TTS) provide a comprehensive list format that can be entered in the Spawner under TTS import. For instance `Rear Admiral Chiraneau + Darth Vader + Agile Gunner + Ruthless / Captain Oicunn + Death Troopers + 0-0-0 + Proximity Mines + BT-1 + Intimidation + Dauntless / `
